@@ -1,0 +1,7 @@
+{
+  "name": "tembo-release-demo",
+  "version": "2.3.1",
+  "description": "A small public API client, used to show a release agent working through 1Claw.",
+  "main": "src/index.js",
+  "license": "MIT"
+}
